@@ -1,0 +1,2405 @@
+fileFormatVersion: 2
+guid: 105d7d7c8308abd41bfdae3b691abfad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8875540630258085958
+    second: "322 Sem T\xEDtulo_20261202020538_0"
+  - first:
+      213: -5795107999475880294
+    second: "322 Sem T\xEDtulo_20261202020538_1"
+  - first:
+      213: 7979780072158501024
+    second: "322 Sem T\xEDtulo_20261202020538_2"
+  - first:
+      213: -5856454071399010657
+    second: "322 Sem T\xEDtulo_20261202020538_3"
+  - first:
+      213: 8927528830750396030
+    second: "322 Sem T\xEDtulo_20261202020538_4"
+  - first:
+      213: 4885658313938322372
+    second: "322 Sem T\xEDtulo_20261202020538_5"
+  - first:
+      213: -8729356450422380759
+    second: "322 Sem T\xEDtulo_20261202020538_6"
+  - first:
+      213: 6902539522532501483
+    second: "322 Sem T\xEDtulo_20261202020538_7"
+  - first:
+      213: -6223785479784155527
+    second: "322 Sem T\xEDtulo_20261202020538_8"
+  - first:
+      213: 974289976247377463
+    second: "322 Sem T\xEDtulo_20261202020538_9"
+  - first:
+      213: -4940426008500281061
+    second: "322 Sem T\xEDtulo_20261202020538_10"
+  - first:
+      213: 6018989028031343010
+    second: "322 Sem T\xEDtulo_20261202020538_11"
+  - first:
+      213: 4842436130345392376
+    second: "322 Sem T\xEDtulo_20261202020538_12"
+  - first:
+      213: -2716661065790327903
+    second: "322 Sem T\xEDtulo_20261202020538_13"
+  - first:
+      213: 2762021896656541528
+    second: "322 Sem T\xEDtulo_20261202020538_14"
+  - first:
+      213: -5763628491553089006
+    second: "322 Sem T\xEDtulo_20261202020538_15"
+  - first:
+      213: 8746708627784593567
+    second: "322 Sem T\xEDtulo_20261202020538_16"
+  - first:
+      213: -5412747755434259367
+    second: "322 Sem T\xEDtulo_20261202020538_17"
+  - first:
+      213: -4246310150613066157
+    second: "322 Sem T\xEDtulo_20261202020538_18"
+  - first:
+      213: -6088520077840385292
+    second: "322 Sem T\xEDtulo_20261202020538_19"
+  - first:
+      213: -312420759614171526
+    second: "322 Sem T\xEDtulo_20261202020538_20"
+  - first:
+      213: 4625261665109924747
+    second: "322 Sem T\xEDtulo_20261202020538_21"
+  - first:
+      213: -4678047042005126648
+    second: "322 Sem T\xEDtulo_20261202020538_22"
+  - first:
+      213: 2807598993546284838
+    second: "322 Sem T\xEDtulo_20261202020538_23"
+  - first:
+      213: -6078922951222557138
+    second: "322 Sem T\xEDtulo_20261202020538_24"
+  - first:
+      213: 5850543956824940751
+    second: "322 Sem T\xEDtulo_20261202020538_25"
+  - first:
+      213: 7594862711891964521
+    second: "322 Sem T\xEDtulo_20261202020538_26"
+  - first:
+      213: 4444850008968536716
+    second: "322 Sem T\xEDtulo_20261202020538_27"
+  - first:
+      213: 2281398184752737528
+    second: "322 Sem T\xEDtulo_20261202020538_28"
+  - first:
+      213: 8850270475510511586
+    second: "322 Sem T\xEDtulo_20261202020538_29"
+  - first:
+      213: 8476859504397202127
+    second: "322 Sem T\xEDtulo_20261202020538_30"
+  - first:
+      213: 1106919946249649347
+    second: "322 Sem T\xEDtulo_20261202020538_31"
+  - first:
+      213: -8496581555218235504
+    second: "322 Sem T\xEDtulo_20261202020538_32"
+  - first:
+      213: 101400582663262021
+    second: "322 Sem T\xEDtulo_20261202020538_33"
+  - first:
+      213: -6531212902538187533
+    second: "322 Sem T\xEDtulo_20261202020538_34"
+  - first:
+      213: -5015412140849031650
+    second: "322 Sem T\xEDtulo_20261202020538_35"
+  - first:
+      213: -6058000824327026811
+    second: "322 Sem T\xEDtulo_20261202020538_36"
+  - first:
+      213: -8319006901005968596
+    second: "322 Sem T\xEDtulo_20261202020538_37"
+  - first:
+      213: -3145669987181742878
+    second: "322 Sem T\xEDtulo_20261202020538_38"
+  - first:
+      213: 4144091687138310968
+    second: "322 Sem T\xEDtulo_20261202020538_39"
+  - first:
+      213: 4516848216692477417
+    second: "322 Sem T\xEDtulo_20261202020538_40"
+  - first:
+      213: -3200310748595417164
+    second: "322 Sem T\xEDtulo_20261202020538_41"
+  - first:
+      213: 3066324508782226696
+    second: "322 Sem T\xEDtulo_20261202020538_42"
+  - first:
+      213: -7472350983302809340
+    second: "322 Sem T\xEDtulo_20261202020538_43"
+  - first:
+      213: -2535170200427736860
+    second: "322 Sem T\xEDtulo_20261202020538_44"
+  - first:
+      213: -5817902883449949398
+    second: "322 Sem T\xEDtulo_20261202020538_45"
+  - first:
+      213: -3172813146793603257
+    second: "322 Sem T\xEDtulo_20261202020538_46"
+  - first:
+      213: 1242378897412496276
+    second: "322 Sem T\xEDtulo_20261202020538_47"
+  - first:
+      213: -8097214155020127442
+    second: "322 Sem T\xEDtulo_20261202020538_48"
+  - first:
+      213: -643545841924074617
+    second: "322 Sem T\xEDtulo_20261202020538_49"
+  - first:
+      213: -4351903161181108286
+    second: "322 Sem T\xEDtulo_20261202020538_50"
+  - first:
+      213: -8928082858407376892
+    second: "322 Sem T\xEDtulo_20261202020538_51"
+  - first:
+      213: 9068759747993999662
+    second: "322 Sem T\xEDtulo_20261202020538_52"
+  - first:
+      213: 5108992490632407978
+    second: "322 Sem T\xEDtulo_20261202020538_53"
+  - first:
+      213: 9090960180857057191
+    second: "322 Sem T\xEDtulo_20261202020538_54"
+  - first:
+      213: -3550457649741187640
+    second: "322 Sem T\xEDtulo_20261202020538_55"
+  - first:
+      213: 5902363684187051839
+    second: "322 Sem T\xEDtulo_20261202020538_56"
+  - first:
+      213: 5440201876028843621
+    second: "322 Sem T\xEDtulo_20261202020538_57"
+  - first:
+      213: 2756913876664543927
+    second: "322 Sem T\xEDtulo_20261202020538_58"
+  - first:
+      213: -3565909804666375715
+    second: "322 Sem T\xEDtulo_20261202020538_59"
+  - first:
+      213: -9043278699261077172
+    second: "322 Sem T\xEDtulo_20261202020538_60"
+  - first:
+      213: 811970454384235735
+    second: "322 Sem T\xEDtulo_20261202020538_61"
+  - first:
+      213: -6454815881630343007
+    second: "322 Sem T\xEDtulo_20261202020538_62"
+  - first:
+      213: 4508408320782727166
+    second: "322 Sem T\xEDtulo_20261202020538_63"
+  - first:
+      213: -2612604336639738311
+    second: "322 Sem T\xEDtulo_20261202020538_64"
+  - first:
+      213: -5035839160289027206
+    second: "322 Sem T\xEDtulo_20261202020538_65"
+  - first:
+      213: -3149910388617228936
+    second: "322 Sem T\xEDtulo_20261202020538_66"
+  - first:
+      213: -3238913811698194049
+    second: "322 Sem T\xEDtulo_20261202020538_67"
+  - first:
+      213: -3651021234640809265
+    second: "322 Sem T\xEDtulo_20261202020538_68"
+  - first:
+      213: 454360960748668450
+    second: "322 Sem T\xEDtulo_20261202020538_69"
+  - first:
+      213: 6432780296309395744
+    second: "322 Sem T\xEDtulo_20261202020538_70"
+  - first:
+      213: -5417019604688529788
+    second: "322 Sem T\xEDtulo_20261202020538_71"
+  - first:
+      213: -3842374475192027953
+    second: "322 Sem T\xEDtulo_20261202020538_72"
+  - first:
+      213: 7865799113613796362
+    second: "322 Sem T\xEDtulo_20261202020538_73"
+  - first:
+      213: 2027511966164124892
+    second: "322 Sem T\xEDtulo_20261202020538_74"
+  - first:
+      213: 6955879539601975078
+    second: "322 Sem T\xEDtulo_20261202020538_75"
+  - first:
+      213: -6804782905754907155
+    second: "322 Sem T\xEDtulo_20261202020538_76"
+  - first:
+      213: -5797781752151757870
+    second: "322 Sem T\xEDtulo_20261202020538_77"
+  - first:
+      213: 7456904993239077620
+    second: "322 Sem T\xEDtulo_20261202020538_78"
+  - first:
+      213: -7822069144580395673
+    second: "322 Sem T\xEDtulo_20261202020538_79"
+  - first:
+      213: -3023219822090327949
+    second: "322 Sem T\xEDtulo_20261202020538_80"
+  - first:
+      213: 4037906564538310478
+    second: "322 Sem T\xEDtulo_20261202020538_81"
+  - first:
+      213: -389001138306682677
+    second: "322 Sem T\xEDtulo_20261202020538_82"
+  - first:
+      213: -9060260561969756118
+    second: "322 Sem T\xEDtulo_20261202020538_83"
+  - first:
+      213: -2847800358016128066
+    second: "322 Sem T\xEDtulo_20261202020538_84"
+  - first:
+      213: 6468057297252460259
+    second: "322 Sem T\xEDtulo_20261202020538_85"
+  - first:
+      213: -2902503632002942144
+    second: "322 Sem T\xEDtulo_20261202020538_86"
+  - first:
+      213: 3708573872877215268
+    second: "322 Sem T\xEDtulo_20261202020538_87"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_0"
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 223
+        width: 45
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6407418bd214c2b70800000000000000
+      internalID: 8875540630258085958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_1"
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 223
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e27307af3a39fa0800000000000000
+      internalID: -5795107999475880294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_2"
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 223
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a89fba62bfddbe60800000000000000
+      internalID: 7979780072158501024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_3"
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 262
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e2fd60d02b9bea0800000000000000
+      internalID: -5856454071399010657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_4"
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 223
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e8fe6eb24f4eb70800000000000000
+      internalID: 8927528830750396030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_5"
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 223
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c34a38e9585dc340800000000000000
+      internalID: 4885658313938322372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_6"
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 223
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9272fc6fe881bd680800000000000000
+      internalID: -8729356450422380759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_7"
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 223
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7e4a0ef1fbacf50800000000000000
+      internalID: 6902539522532501483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_8"
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 223
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9763b37c41ca0a9a0800000000000000
+      internalID: -6223785479784155527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_9"
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 258
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ed276429f558d00800000000000000
+      internalID: 974289976247377463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_10"
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 223
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b116d3488b4107bb0800000000000000
+      internalID: -4940426008500281061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_11"
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 223
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a928ca81aeb78350800000000000000
+      internalID: 6018989028031343010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_12"
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 223
+        width: 39
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f811c4110ac33340800000000000000
+      internalID: 4842436130345392376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_13"
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 223
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3fe66772b7c4ad0800000000000000
+      internalID: -2716661065790327903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_14"
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 222
+        width: 55
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857501cf74ca45620800000000000000
+      internalID: 2762021896656541528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_15"
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 223
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a58a78c6a7300b0800000000000000
+      internalID: -5763628491553089006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_16"
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 223
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90f1f8a72d826970800000000000000
+      internalID: 8746708627784593567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_17"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 261
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c4c8a289e02e4b0800000000000000
+      internalID: -5412747755434259367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_18"
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 223
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e929a7a631215c0800000000000000
+      internalID: -4246310150613066157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_19"
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 223
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa7d706f3b318ba0800000000000000
+      internalID: -6088520077840385292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_20"
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 262
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a765db279fe0aabf0800000000000000
+      internalID: -312420759614171526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_21"
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 223
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bdb1e8afa303040800000000000000
+      internalID: 4625261665109924747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_22"
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 223
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802b7ba200d341fb0800000000000000
+      internalID: -4678047042005126648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_23"
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 203
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f021ac86896f620800000000000000
+      internalID: 2807598993546284838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_24"
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 223
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26096b88c353aba0800000000000000
+      internalID: -6078922951222557138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_25"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 223
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0eb513bbe413150800000000000000
+      internalID: 5850543956824940751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_26"
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 203
+        width: 24
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9623e2ca56f566960800000000000000
+      internalID: 7594862711891964521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_27"
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 223
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82267888874fad30800000000000000
+      internalID: 4444850008968536716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_28"
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 223
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc6869cf8729af10800000000000000
+      internalID: 2281398184752737528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_29"
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 218
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e77ee25b1a72da70800000000000000
+      internalID: 8850270475510511586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_30"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 223
+        width: 55
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc23d729ecad3a570800000000000000
+      internalID: 8476859504397202127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_31"
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 223
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc310f83d19c5f00800000000000000
+      internalID: 1106919946249649347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_32"
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 223
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fb414a714161a80800000000000000
+      internalID: -8496581555218235504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_33"
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 223
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f49adea4f386100800000000000000
+      internalID: 101400582663262021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_34"
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 223
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc63cf08787c55a0800000000000000
+      internalID: -6531212902538187533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_35"
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 138
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16138e0b3da56ab0800000000000000
+      internalID: -5015412140849031650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_36"
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 138
+        width: 21
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587c6f0d858adeba0800000000000000
+      internalID: -6058000824327026811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_37"
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 134
+        width: 48
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b148dac43fc8c80800000000000000
+      internalID: -8319006901005968596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_38"
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 138
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4bc6920d55854d0800000000000000
+      internalID: -3145669987181742878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_39"
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 137
+        width: 42
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b3780ee65c28930800000000000000
+      internalID: 4144091687138310968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_40"
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 177
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edcf4495811fae30800000000000000
+      internalID: 4516848216692477417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_41"
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 180
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf0b1384563693d0800000000000000
+      internalID: -3200310748595417164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_42"
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 138
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80de90805e5cd8a20800000000000000
+      internalID: 3066324508782226696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_43"
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 138
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409f133fe50ec4890800000000000000
+      internalID: -7472350983302809340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_44"
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 138
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e05956722441dcd0800000000000000
+      internalID: -2535170200427736860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_45"
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 138
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23be3ee628a24fa0800000000000000
+      internalID: -5817902883449949398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_46"
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 138
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f8da6d047e7f3d0800000000000000
+      internalID: -3172813146793603257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_47"
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 138
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b96b85601dd3110800000000000000
+      internalID: 1242378897412496276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_48"
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 138
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23b2cb70aae0af80800000000000000
+      internalID: -8097214155020127442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_49"
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 138
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7839f67677aa117f0800000000000000
+      internalID: -643545841924074617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_50"
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 138
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c786ecd12fea93c0800000000000000
+      internalID: -4351903161181108286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_51"
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 138
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408cf5b71f3191480800000000000000
+      internalID: -8928082858407376892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_52"
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 138
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e291b8441f4badd70800000000000000
+      internalID: 9068759747993999662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_53"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 138
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab68440a99c6e640800000000000000
+      internalID: 5108992490632407978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_54"
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 138
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afa4375e14992e70800000000000000
+      internalID: 9090960180857057191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_55"
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 138
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5bb15249d3abec0800000000000000
+      internalID: -3550457649741187640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_56"
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 138
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37922baf7869e150800000000000000
+      internalID: 5902363684187051839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_57"
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 138
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566ec1768ca7f7b40800000000000000
+      internalID: 5440201876028843621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_58"
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 133
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba6fe66096824620800000000000000
+      internalID: 2756913876664543927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_59"
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 138
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd137c7fce7538ec0800000000000000
+      internalID: -3565909804666375715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_60"
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 138
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49dfa5bfe1df7280800000000000000
+      internalID: -9043278699261077172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_61"
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 138
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d45fa583d2b44b00800000000000000
+      internalID: 811970454384235735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_62"
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 138
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0afdc9723eb66a0800000000000000
+      internalID: -6454815881630343007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_63"
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 118
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef77bae2b75119e30800000000000000
+      internalID: 4508408320782727166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_64"
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 138
+        width: 18
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e71ffa23a2ebbd0800000000000000
+      internalID: -2612604336639738311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_65"
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 138
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b98f8f6fa1d1ab0800000000000000
+      internalID: -5035839160289027206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_66"
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 138
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d4824c0354944d0800000000000000
+      internalID: -3149910388617228936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_67"
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 93
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f796f9b7c011d03d0800000000000000
+      internalID: -3238913811698194049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_68"
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 52
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc293d1f787f45dc0800000000000000
+      internalID: -3651021234640809265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_69"
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 52
+        width: 39
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226ca31f2e63e4600800000000000000
+      internalID: 454360960748668450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_70"
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 91
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02157afd893d54950800000000000000
+      internalID: 6432780296309395744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_71"
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 52
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4869631ce51e2d4b0800000000000000
+      internalID: -5417019604688529788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_72"
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 52
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4b628c5c42daac0800000000000000
+      internalID: -3842374475192027953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_73"
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 52
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0468897e9ee82d60800000000000000
+      internalID: 7865799113613796362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_74"
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 52
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd40119146b232c10800000000000000
+      internalID: 2027511966164124892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_75"
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 32
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6272262669f388060800000000000000
+      internalID: 6955879539601975078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_76"
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 52
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded04d0200e8091a0800000000000000
+      internalID: -6804782905754907155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_77"
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 52
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dba0c1e6342a8fa0800000000000000
+      internalID: -5797781752151757870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_78"
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 52
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f21add359f3c7760800000000000000
+      internalID: 7456904993239077620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_79"
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 52
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76dedbc5e8d627390800000000000000
+      internalID: -7822069144580395673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_80"
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 52
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378e26ae69d5b06d0800000000000000
+      internalID: -3023219822090327949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_81"
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 52
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f168f60a6890830800000000000000
+      internalID: 4037906564538310478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_82"
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 52
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0f106968df99af0800000000000000
+      internalID: -389001138306682677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_83"
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 52
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28cf4fa50d734280800000000000000
+      internalID: -9060260561969756118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_84"
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 52
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbe735a9a49a78d0800000000000000
+      internalID: -2847800358016128066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_85"
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 52
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e62b95b7d723c950800000000000000
+      internalID: 6468057297252460259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_86"
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 52
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bfe27235c38b7d0800000000000000
+      internalID: -2902503632002942144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "322 Sem T\xEDtulo_20261202020538_87"
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 49
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e142cd940877330800000000000000
+      internalID: 3708573872877215268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "322 Sem T\xEDtulo_20261202020538_0": 8875540630258085958
+      "322 Sem T\xEDtulo_20261202020538_1": -5795107999475880294
+      "322 Sem T\xEDtulo_20261202020538_10": -4940426008500281061
+      "322 Sem T\xEDtulo_20261202020538_11": 6018989028031343010
+      "322 Sem T\xEDtulo_20261202020538_12": 4842436130345392376
+      "322 Sem T\xEDtulo_20261202020538_13": -2716661065790327903
+      "322 Sem T\xEDtulo_20261202020538_14": 2762021896656541528
+      "322 Sem T\xEDtulo_20261202020538_15": -5763628491553089006
+      "322 Sem T\xEDtulo_20261202020538_16": 8746708627784593567
+      "322 Sem T\xEDtulo_20261202020538_17": -5412747755434259367
+      "322 Sem T\xEDtulo_20261202020538_18": -4246310150613066157
+      "322 Sem T\xEDtulo_20261202020538_19": -6088520077840385292
+      "322 Sem T\xEDtulo_20261202020538_2": 7979780072158501024
+      "322 Sem T\xEDtulo_20261202020538_20": -312420759614171526
+      "322 Sem T\xEDtulo_20261202020538_21": 4625261665109924747
+      "322 Sem T\xEDtulo_20261202020538_22": -4678047042005126648
+      "322 Sem T\xEDtulo_20261202020538_23": 2807598993546284838
+      "322 Sem T\xEDtulo_20261202020538_24": -6078922951222557138
+      "322 Sem T\xEDtulo_20261202020538_25": 5850543956824940751
+      "322 Sem T\xEDtulo_20261202020538_26": 7594862711891964521
+      "322 Sem T\xEDtulo_20261202020538_27": 4444850008968536716
+      "322 Sem T\xEDtulo_20261202020538_28": 2281398184752737528
+      "322 Sem T\xEDtulo_20261202020538_29": 8850270475510511586
+      "322 Sem T\xEDtulo_20261202020538_3": -5856454071399010657
+      "322 Sem T\xEDtulo_20261202020538_30": 8476859504397202127
+      "322 Sem T\xEDtulo_20261202020538_31": 1106919946249649347
+      "322 Sem T\xEDtulo_20261202020538_32": -8496581555218235504
+      "322 Sem T\xEDtulo_20261202020538_33": 101400582663262021
+      "322 Sem T\xEDtulo_20261202020538_34": -6531212902538187533
+      "322 Sem T\xEDtulo_20261202020538_35": -5015412140849031650
+      "322 Sem T\xEDtulo_20261202020538_36": -6058000824327026811
+      "322 Sem T\xEDtulo_20261202020538_37": -8319006901005968596
+      "322 Sem T\xEDtulo_20261202020538_38": -3145669987181742878
+      "322 Sem T\xEDtulo_20261202020538_39": 4144091687138310968
+      "322 Sem T\xEDtulo_20261202020538_4": 8927528830750396030
+      "322 Sem T\xEDtulo_20261202020538_40": 4516848216692477417
+      "322 Sem T\xEDtulo_20261202020538_41": -3200310748595417164
+      "322 Sem T\xEDtulo_20261202020538_42": 3066324508782226696
+      "322 Sem T\xEDtulo_20261202020538_43": -7472350983302809340
+      "322 Sem T\xEDtulo_20261202020538_44": -2535170200427736860
+      "322 Sem T\xEDtulo_20261202020538_45": -5817902883449949398
+      "322 Sem T\xEDtulo_20261202020538_46": -3172813146793603257
+      "322 Sem T\xEDtulo_20261202020538_47": 1242378897412496276
+      "322 Sem T\xEDtulo_20261202020538_48": -8097214155020127442
+      "322 Sem T\xEDtulo_20261202020538_49": -643545841924074617
+      "322 Sem T\xEDtulo_20261202020538_5": 4885658313938322372
+      "322 Sem T\xEDtulo_20261202020538_50": -4351903161181108286
+      "322 Sem T\xEDtulo_20261202020538_51": -8928082858407376892
+      "322 Sem T\xEDtulo_20261202020538_52": 9068759747993999662
+      "322 Sem T\xEDtulo_20261202020538_53": 5108992490632407978
+      "322 Sem T\xEDtulo_20261202020538_54": 9090960180857057191
+      "322 Sem T\xEDtulo_20261202020538_55": -3550457649741187640
+      "322 Sem T\xEDtulo_20261202020538_56": 5902363684187051839
+      "322 Sem T\xEDtulo_20261202020538_57": 5440201876028843621
+      "322 Sem T\xEDtulo_20261202020538_58": 2756913876664543927
+      "322 Sem T\xEDtulo_20261202020538_59": -3565909804666375715
+      "322 Sem T\xEDtulo_20261202020538_6": -8729356450422380759
+      "322 Sem T\xEDtulo_20261202020538_60": -9043278699261077172
+      "322 Sem T\xEDtulo_20261202020538_61": 811970454384235735
+      "322 Sem T\xEDtulo_20261202020538_62": -6454815881630343007
+      "322 Sem T\xEDtulo_20261202020538_63": 4508408320782727166
+      "322 Sem T\xEDtulo_20261202020538_64": -2612604336639738311
+      "322 Sem T\xEDtulo_20261202020538_65": -5035839160289027206
+      "322 Sem T\xEDtulo_20261202020538_66": -3149910388617228936
+      "322 Sem T\xEDtulo_20261202020538_67": -3238913811698194049
+      "322 Sem T\xEDtulo_20261202020538_68": -3651021234640809265
+      "322 Sem T\xEDtulo_20261202020538_69": 454360960748668450
+      "322 Sem T\xEDtulo_20261202020538_7": 6902539522532501483
+      "322 Sem T\xEDtulo_20261202020538_70": 6432780296309395744
+      "322 Sem T\xEDtulo_20261202020538_71": -5417019604688529788
+      "322 Sem T\xEDtulo_20261202020538_72": -3842374475192027953
+      "322 Sem T\xEDtulo_20261202020538_73": 7865799113613796362
+      "322 Sem T\xEDtulo_20261202020538_74": 2027511966164124892
+      "322 Sem T\xEDtulo_20261202020538_75": 6955879539601975078
+      "322 Sem T\xEDtulo_20261202020538_76": -6804782905754907155
+      "322 Sem T\xEDtulo_20261202020538_77": -5797781752151757870
+      "322 Sem T\xEDtulo_20261202020538_78": 7456904993239077620
+      "322 Sem T\xEDtulo_20261202020538_79": -7822069144580395673
+      "322 Sem T\xEDtulo_20261202020538_8": -6223785479784155527
+      "322 Sem T\xEDtulo_20261202020538_80": -3023219822090327949
+      "322 Sem T\xEDtulo_20261202020538_81": 4037906564538310478
+      "322 Sem T\xEDtulo_20261202020538_82": -389001138306682677
+      "322 Sem T\xEDtulo_20261202020538_83": -9060260561969756118
+      "322 Sem T\xEDtulo_20261202020538_84": -2847800358016128066
+      "322 Sem T\xEDtulo_20261202020538_85": 6468057297252460259
+      "322 Sem T\xEDtulo_20261202020538_86": -2902503632002942144
+      "322 Sem T\xEDtulo_20261202020538_87": 3708573872877215268
+      "322 Sem T\xEDtulo_20261202020538_9": 974289976247377463
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
